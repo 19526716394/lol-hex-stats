@@ -385,7 +385,7 @@ foreach ($hp in $heroItemsRaw.PSObject.Properties) {
       pick = R2(([double]$v.games / $eq) * 100)
     }
   }
-  $items = @($items | Sort-Object { $_.games } -Descending | Select-Object -First 5)
+  $items = @($items | Sort-Object { $_.games } -Descending | Select-Object -First 7)
 
   # 该英雄的高收益海克斯
   $augRows = @()
@@ -410,7 +410,7 @@ foreach ($hp in $heroItemsRaw.PSObject.Properties) {
       }
     }
   }
-  $augRows = @($augRows | Sort-Object { $_.delta } -Descending | Select-Object -First 6)
+  $augRows = @($augRows | Sort-Object { $_.delta } -Descending | Select-Object -First 8)
 
   # 海克斯 × 出装
   $combos = @()
