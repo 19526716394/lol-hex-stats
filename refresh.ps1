@@ -1,6 +1,6 @@
 ﻿param(
   [switch]$SkipArena,
-  [int]$ArenaTop = 30,
+  [int]$ArenaTop = 60,
   [switch]$Force
 )
 

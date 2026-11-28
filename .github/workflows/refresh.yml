@@ -23,7 +23,7 @@ jobs:
 
       - name: Refresh snapshot
         shell: powershell
-        run: .\refresh.ps1 -ArenaTop 30
+        run: .\refresh.ps1 -ArenaTop 60
 
       - name: Commit refreshed snapshot
         shell: powershell
